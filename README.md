@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Danish-Rahim">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=738cb0&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Danish" alt="Hello! I&#39;m Danish" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=738cb0&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Danish" alt="Hello! I'm Danish" />
   </a>
 </p>
 
@@ -19,7 +19,6 @@ Building with Python, data, and AI. Learning ML, GenAI, and cloud one project at
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -38,7 +37,7 @@ Building with Python, data, and AI. Learning ML, GenAI, and cloud one project at
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
@@ -52,8 +51,8 @@ Building with Python, data, and AI. Learning ML, GenAI, and cloud one project at
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Danish-Rahim&show_icons=true&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Danish-Rahim&layout=compact&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Danish-Rahim&show_icons=true&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&count_private=true&include_all_commits=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Danish-Rahim&layout=compact&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&langs_count=8&hide=html,css" alt="top langs" />
 </p>
 
 ### 📈 Contribution Graph
