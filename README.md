@@ -52,7 +52,7 @@ Building with Python, data, and AI. Learning ML, GenAI, and cloud one project at
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Danish-Rahim&show_icons=true&hide_rank=true&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Danish-Rahim&layout=compact&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&langs_count=8&hide=html,css" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Danish-Rahim&layout=compact&theme=tokyonight&title_color=738cb0&icon_color=738cb0&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 📈 Contribution Graph
