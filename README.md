@@ -59,7 +59,7 @@ Building with Python, data, and AI. Learning ML, GenAI, and cloud one project at
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Danish-Rahim&custom_title=Contribution%20Graph&bg_color=00000000&color=738cb0&line=738cb0&point=c9d1d9&area=true&hide_border=true&v=2" alt="activity graph" />
+  <img src="https://raw.githubusercontent.com/Danish-Rahim/Danish-Rahim/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
 
